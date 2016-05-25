@@ -5,10 +5,10 @@ This plugn belongs to family of Jenkins plugins that are used during performance
 Purpose of this plugn isn CSV files visualization.
 
 The plugin is able to analyze and visualize any CSV files with followng required columns:
-*Host - hostname string
-*Process - process name string
-*PID - process ID
-*timestamp - unix timestamp (seconds from 1970)
+* Host - hostname string
+* Process - process name string
+* PID - process ID
+* timestamp - unix timestamp (seconds from 1970)
 
 Example:
 <pre>
@@ -20,10 +20,10 @@ host1,    bash, 16960, 1461111121,         13420,           0.0, ...
 </pre>
 
 ##Configuration of the plugin:
-<TODO>
+TODO
 
 ##Output image example:
-<TODO>
+TODO
 
 
 
