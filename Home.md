@@ -19,8 +19,10 @@ host1,    java, 15924, 1461081950,       1082868,           1.2, ...
 host1,    bash, 16960, 1461111121,         13420,           0.0, ...
 
 Configuration of the plugin:
+<TODO>
 
 Output image example:
+<TODO>
 
 
 
